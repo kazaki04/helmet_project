@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Training outputs and caches
+runs/
+*.cache
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
